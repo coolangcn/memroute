@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "memroute"
+version = "0.1.0"
+description = "Cross-IDE routed Markdown memory hooks with deterministic bucket selection and optional vector recall"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["ai-agent", "memory", "claude-code", "codebuddy", "trae", "mcp", "hooks"]
+dependencies = []
+
+[project.scripts]
+memroute = "memroute.cli:main"
+memroute-bridge = "memroute.bridge:main"
+
+[tool.setuptools.packages.find]
+include = ["memroute*"]

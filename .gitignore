@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# Runtime state generated inside initialized memory workspaces
+docs/memory/.state/
+docs/memory/sessions/
+docs/memory/SESSION_LOG.md
+*.memroute.bak
+.memroute.json.local

@@ -1,0 +1,17 @@
+{
+  "memory_dir": "docs/memory",
+  "project_max_chars": 6000,
+  "global_max_chars": 4800,
+  "session_max_chars": 5600,
+  "handover_max_chars": 600,
+  "follow_max_chars": 2200,
+  "follow_max_rounds": 4,
+  "stale_log_threshold": 5,
+  "auto_register_new_projects": true,
+  "generic_triggers": [
+    "后端", "服务", "前端", "页面", "部署", "发布", "接口", "脚本",
+    "菜单", "路由", "端口", "统计", "报错", "权限", "登录", "容器",
+    "backend", "frontend", "service", "deploy", "api", "port", "bug"
+  ],
+  "skip_dirs": ["docs", "tools", "node_modules", "vendor", "dist", "build"]
+}
