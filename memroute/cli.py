@@ -41,7 +41,17 @@ def run_hook(mode, async_mode=False, root_override=None):
             os._exit(0)
 
 
+def _force_utf8_stdio():
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, 'reconfigure'):
+            try:
+                stream.reconfigure(encoding='utf-8', errors='replace')
+            except Exception:
+                pass
+
+
 def main(argv=None):
+    _force_utf8_stdio()
     argv = list(sys.argv[1:] if argv is None else argv)
     parser = argparse.ArgumentParser(prog='memroute', description='Cross-IDE routed Markdown memory hooks')
     sub = parser.add_subparsers(dest='cmd')
